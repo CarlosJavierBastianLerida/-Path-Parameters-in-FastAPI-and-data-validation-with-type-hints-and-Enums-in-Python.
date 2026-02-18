@@ -1,2 +1,2 @@
-# Path Parameters in FastAPI and data validation with type hints and Enums in Python.
+# Parámetros de Ruta en FastAPI y validación de datos con pistas de tipo (Type Hints) y Enums en Python.
 
